@@ -6,7 +6,7 @@
 |------|------|
 | 文档名称 | YOLO Platform V2.0 项目说明 |
 | 版本号 | v2.0.0 |
-| 编写日期 | 2026-04-22 |
+| 编写日期 | 2026-11-22 |
 | 编写人 | zaijienantao-jiejie |
 | 项目主页 | https://github.com/zaijienantao-jiejie/YOLO_PlatFrom |
 
@@ -32,8 +32,7 @@ YOLO Platform V2.0 是一款面向工业级应用的全功能计算机视觉开�
 
 | 版本 | 发布日期 | 主要更新内容 |
 |------|----------|--------------|
-| **v2.0.0** | 2026-04-22 | 重大版本更新：新增分类、分割、姿态估计、OBB四种任务支持；AI辅助标注全任务覆盖；系统诊断工具；现代化UI升级；完整的7篇技术文档 |
-| v1.0.0 | 2026-03-31 | 初始版本发布：支持目标检测任务；数据集管理；模型训练评估部署 |
+| **v2.0.0** | 2026-11-22 | 重大版本更新：新增分类、分割、姿态估计、OBB四种任务支持；AI辅助标注全任务覆盖；系统诊断工具；现代化UI升级；完整的7篇技术文档 |
 
 ---
 
@@ -442,7 +441,12 @@ pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
 
 ## 许可证
 
-本项目采用 **MIT License** 开源协议，可自由使用、修改和分发。详见 [LICENSE.txt](LICENSE.txt) 文件。
+本仓库的代码与文档采用不同的授权方式：
+
+| 范围 | 许可证 | 说明 |
+|------|--------|------|
+| 代码部分（`auth/`、`core/`、`data/`、`deployment/`、`gui/`、`services/`、`tests/`、`main.py`、`train_cli.py`、requirements、spec 等） | [MIT License](LICENSE-CODE) | 由本项目维护者独立实现，可自由使用、修改和分发 |
+| 文档部分（`docs/` 目录） | [文档版权声明](LICENSE-DOCS) | 版权归原作者 FongSeungyen，不适用 MIT，未经许可不得单独转载或商用 |
 
 ---
 
@@ -469,12 +473,16 @@ pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
 
 *本文档遵循 MIT 开源协议。*
 
-*最后更新：2026-04-22*
-
-<img width="903" height="810" alt="9cee14dfecc804352ce1b58cbd56ed25" src="https://github.com/user-attachments/assets/cb55fca1-bc7d-4cfb-ab03-35e26186e524" />
+*最后更新：2026-11-22*
 
 
 ---
 
-<img width="3200" height="3600" alt="QR Code" src="https://github.com/user-attachments/assets/366e7a06-225c-40e9-ac26-f4f0416c5be3" />
+#### 版权说明
+
+- **代码部分**：本仓库中 `auth/`、`config/`、`core/`、`data/`、`deployment/`、`gui/`、`services/`、`tests/`、`Theme/` 目录，以及根目录 `main.py`、`train_cli.py`、各类 requirements 与 spec 文件，由本人独立实现，采用 [MIT 协议](LICENSE-CODE)。
+
+- **文档部分**：`docs/` 目录（含 `docs/zh/` 下 7 篇文档）来源于原作者 **FongSeungyen**，文档著作权归原作者所有，详见 [LICENSE-DOCS](LICENSE-DOCS)。文档仅作学习参考使用，未经原作者许可不得单独转载、商用，也不随代码的 MIT 协议一同开放。
+
+- **原项目说明**：原项目仅公开了技术文档，未提供任何源代码；本仓库代码为参考上述文档独立实现。
 

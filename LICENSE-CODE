@@ -1,0 +1,75 @@
+MIT License
+
+Copyright (c) 2026 zaijienantao-jiejie
+
+================================================================================
+适用范围（Scope）
+================================================================================
+
+本许可证仅适用于本仓库中的**程序代码与配置文件**，包括但不限于：
+
+  auth/  config/  core/  data/  deployment/  gui/  services/  tests/  Theme/
+  main.py  train_cli.py  requirements.txt  requirements-minimal.txt
+  requirements-gpu.txt  *.spec  以及其他脚本、配置与构建文件
+
+以下内容**不在**本许可证范围内，其权利归属见 LICENSE-DOCS：
+
+  docs/ 目录下的全部文档（含 docs/zh/*.md）
+
+================================================================================
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software (the "Software"), to deal in the Software without
+restriction, including without limitation the rights to use, copy, modify,
+merge, publish, distribute, sublicense, and/or sell copies of the Software,
+and to permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================================================================================
+中文说明
+================================================================================
+
+上述 MIT 许可证授予任何人免费获得本仓库代码副本的权利，可以无限制地处理本
+代码，包括但不限于使用、复制、修改、合并、发布、分发、再许可和/或销售代码
+副本，并允许向其提供代码的人这样做，但须满足以下条件：
+
+上述版权声明和本许可声明应包含在本代码的所有副本或实质性部分中。
+
+本代码按"原样"提供，不提供任何形式的明示或暗示担保，包括但不限于对适销性、
+特定用途适用性和非侵权性的担保。在任何情况下，作者或版权持有人均不对任何
+索赔、损害或其他责任负责，无论是在合同诉讼、侵权诉讼或其他诉讼中，还是因
+本代码或本代码的使用或其他交易而产生、引起或与之相关的索赔、损害或其他责任。
+
+================================================================================
+第三方开源组件
+================================================================================
+
+本仓库代码依赖以下开源组件，各组件的许可证以其官方文档为准：
+
+  1. PySide6 (Qt for Python)  - LGPL v3 / GPL v3   https://doc.qt.io/qtforpython/
+  2. PyTorch                  - BSD 3-Clause       https://pytorch.org/
+  3. Ultralytics YOLO         - AGPL-3.0           https://github.com/ultralytics/ultralytics
+  4. OpenCV                   - Apache 2.0         https://opencv.org/
+  5. FastAPI                  - MIT                https://fastapi.tiangolo.com/
+  6. NumPy                    - BSD 3-Clause       https://numpy.org/
+  7. Matplotlib               - PSF-based          https://matplotlib.org/
+
+注意：Ultralytics YOLO 采用 AGPL-3.0，若将本仓库用于商业分发，需自行评估
+AGPL-3.0 的合规要求（或向 Ultralytics 获取商业授权）。
+
+================================================================================
+
+项目主页：https://github.com/zaijienantao-jiejie/YOLO_PlatFrom
+
+最后更新：2026-12-11
